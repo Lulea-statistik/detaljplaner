@@ -1,0 +1,28 @@
+{
+  "datum": "2026-11-23",
+  "forsta_matning": false,
+  "andringar": [
+    {
+      "typ": "andrad",
+      "namn": "Förslag till ny Detaljplan för del av centrum, Hajen 7 och del av Innerstaden 2:1",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2025-01-13-forslag-till-ny-detaljplan-for-del-av-centrum-hajen-7-och-del-av-innerstaden-21.html",
+      "andringar": {
+        "status": {
+          "tidigare": "På samråd",
+          "nu": "Under arbete"
+        }
+      }
+    },
+    {
+      "typ": "andrad",
+      "namn": "Förslag till ändring av detaljplan för del av Bilen 23",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2026-03-13-forslag-till-andring-av-detaljplan-for-del-av-bilen-23.html",
+      "andringar": {
+        "status": {
+          "tidigare": "På samråd",
+          "nu": "Under arbete"
+        }
+      }
+    }
+  ]
+}
