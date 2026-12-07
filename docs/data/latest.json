@@ -1,16 +1,16 @@
 {
-  "hamtad_utc": "2026-11-30T19:23:47+00:00",
+  "hamtad_utc": "2026-12-07T19:45:39+00:00",
   "kallista": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html",
-  "antal": 46,
+  "antal": 47,
   "planer": [
     {
-      "id": "3a0d37bf170658f9c353",
+      "id": "c61022b76f5e4472f2b7",
       "arendenummer": "KLF2025/1386",
-      "namn": "Antagande: Förslag till planprogram för Luleå Centralstation och Östra stranden",
+      "namn": "Antagen: Förslag till planprogram för Luleå Centralstation och Östra stranden",
       "omrade": "",
-      "status": "Under arbete",
+      "status": "Antagen",
       "planprocess": "Syftet med planprogrammet är att utveckla Luleå Centralstation som en attraktiv bytesnod för hållbart resande och att hantera stadsutveckling i stationsområdet och Östra stranden som en helhet.",
-      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2026-02-25-antagande-forslag-till-planprogram-for-lulea-centralstation-och-ostra-stranden.html",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2026-02-25-antagen-forslag-till-planprogram-for-lulea-centralstation-och-ostra-stranden.html",
       "kalla": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html"
     },
     {
@@ -28,7 +28,7 @@
       "arendenummer": "KLF2023/1745",
       "namn": "Förslag till ny Detaljplan för Gammelstaden 6:166, Kyrkbyn",
       "omrade": "",
-      "status": "Under arbete",
+      "status": "På samråd",
       "planprocess": "Möjliggöra för nytt bostadsområde, KLF 2023/1745",
       "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2023-04-12-forslag-till-ny-detaljplan-for-gammelstaden-6166-kyrkbyn.html",
       "kalla": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html"
@@ -344,6 +344,16 @@
       "kalla": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html"
     },
     {
+      "id": "7e4b3303d1efc1c0c289",
+      "arendenummer": "KLF2026/739",
+      "namn": "Förslag till ny detaljplan för del av Hertsön 11:1007, Ejdergränd 18",
+      "omrade": "",
+      "status": "Under arbete",
+      "planprocess": "Möjliggöra bostadsändamål med inriktning mot grupp- och servicebostäder på Hertsön",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2026-12-01-forslag-till-ny-detaljplan-for-del-av-hertson-111007-ejdergrand-18.html",
+      "kalla": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html"
+    },
+    {
       "id": "338ac10e11b76a309798",
       "arendenummer": "KLF2023/1747",
       "namn": "Förslag till ny detaljplan för del av Mjölkudden, Mjölkudden 3:13 m.fl.",
@@ -438,7 +448,7 @@
       "arendenummer": "KLF2024-1056",
       "namn": "Förslag till ändring av detaljplan för del av Bergviken, Daggkåpan 1 och del av Bergviken 5:10",
       "omrade": "",
-      "status": "På samråd",
+      "status": "Under arbete",
       "planprocess": "Pröva förutsättningar för vård- och omsorgsboende. Ärendenummer: KLF2024-1056",
       "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2025-03-06-forslag-till-andring-av-detaljplan-for-del-av-bergviken-daggkapan-1-och-del-av-bergviken-510.html",
       "kalla": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html"

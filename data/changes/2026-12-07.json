@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-07",
+  "forsta_matning": false,
+  "andringar": [
+    {
+      "typ": "ny",
+      "namn": "Antagen: Förslag till planprogram för Luleå Centralstation och Östra stranden",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2026-02-25-antagen-forslag-till-planprogram-for-lulea-centralstation-och-ostra-stranden.html",
+      "nytt": {
+        "id": "c61022b76f5e4472f2b7",
+        "arendenummer": "KLF2025/1386",
+        "namn": "Antagen: Förslag till planprogram för Luleå Centralstation och Östra stranden",
+        "omrade": "",
+        "status": "Antagen",
+        "planprocess": "Syftet med planprogrammet är att utveckla Luleå Centralstation som en attraktiv bytesnod för hållbart resande och att hantera stadsutveckling i stationsområdet och Östra stranden som en helhet.",
+        "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2026-02-25-antagen-forslag-till-planprogram-for-lulea-centralstation-och-ostra-stranden.html",
+        "kalla": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html"
+      }
+    },
+    {
+      "typ": "andrad",
+      "namn": "Förslag till ny Detaljplan för Gammelstaden 6:166, Kyrkbyn",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2023-04-12-forslag-till-ny-detaljplan-for-gammelstaden-6166-kyrkbyn.html",
+      "andringar": {
+        "status": {
+          "tidigare": "Under arbete",
+          "nu": "På samråd"
+        }
+      }
+    },
+    {
+      "typ": "ny",
+      "namn": "Förslag till ny detaljplan för del av Hertsön 11:1007, Ejdergränd 18",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2026-12-01-forslag-till-ny-detaljplan-for-del-av-hertson-111007-ejdergrand-18.html",
+      "nytt": {
+        "id": "7e4b3303d1efc1c0c289",
+        "arendenummer": "KLF2026/739",
+        "namn": "Förslag till ny detaljplan för del av Hertsön 11:1007, Ejdergränd 18",
+        "omrade": "",
+        "status": "Under arbete",
+        "planprocess": "Möjliggöra bostadsändamål med inriktning mot grupp- och servicebostäder på Hertsön",
+        "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2026-12-01-forslag-till-ny-detaljplan-for-del-av-hertson-111007-ejdergrand-18.html",
+        "kalla": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html"
+      }
+    },
+    {
+      "typ": "andrad",
+      "namn": "Förslag till ändring av detaljplan för del av Bergviken, Daggkåpan 1 och del av Bergviken 5:10",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2025-03-06-forslag-till-andring-av-detaljplan-for-del-av-bergviken-daggkapan-1-och-del-av-bergviken-510.html",
+      "andringar": {
+        "status": {
+          "tidigare": "På samråd",
+          "nu": "Under arbete"
+        }
+      }
+    },
+    {
+      "typ": "saknas_i_listan",
+      "namn": "Antagande: Förslag till planprogram för Luleå Centralstation och Östra stranden",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2026-02-25-antagande-forslag-till-planprogram-for-lulea-centralstation-och-ostra-stranden.html"
+    }
+  ]
+}
