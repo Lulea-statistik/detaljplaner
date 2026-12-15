@@ -1,7 +1,7 @@
 {
-  "hamtad_utc": "2026-12-07T19:45:39+00:00",
+  "hamtad_utc": "2026-12-15T01:57:45+00:00",
   "kallista": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html",
-  "antal": 47,
+  "antal": 48,
   "planer": [
     {
       "id": "c61022b76f5e4472f2b7",
@@ -158,7 +158,7 @@
       "arendenummer": "KLF2024/324",
       "namn": "Förslag till ny Detaljplan för del av Kronan, Logementet 1, Skidan 1 och del av Kronan 1:1",
       "omrade": "",
-      "status": "På samråd",
+      "status": "Under arbete",
       "planprocess": "Utveckling av parkeringshus samt utreda typ av bebyggelse som passar till Lulsundsbergets sluttning, KLF2024/324",
       "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2024-04-29-forslag-till-ny-detaljplan-for-del-av-kronan-logementet-1-skidan-1-och-del-av-kronan-11.html",
       "kalla": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html"
@@ -311,6 +311,16 @@
       "status": "Under arbete",
       "planprocess": "Undersöka möjligheter för verksamhetsområde bland annat för förvaring av båtar. Ärendenummer KLF2023/1247",
       "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2025-02-26-forslag-till-ny-detaljplan-for-del-av-bergnaset-11-marinomradet.html",
+      "kalla": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html"
+    },
+    {
+      "id": "e8a2621203b323b67bc0",
+      "arendenummer": "KLF2026/428",
+      "namn": "Förslag till ny detaljplan för del av Centrum, Bocken 9",
+      "omrade": "",
+      "status": "Under arbete",
+      "planprocess": "Förtätning av bostäder",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2026-12-14-forslag-till-ny-detaljplan-for-del-av-centrum-bocken-9.html",
       "kalla": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html"
     },
     {

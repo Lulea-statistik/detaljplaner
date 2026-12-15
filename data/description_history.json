@@ -1,6 +1,6 @@
 {
   "startdatum": "2026-10-15",
-  "senast_observerad": "2026-12-07",
+  "senast_observerad": "2026-12-15",
   "planer": {
     "050b78742db49b3db2a7": {
       "namn": "Förslag till ny Detaljplan för Daggkåpan 2, Bergviken",
@@ -677,6 +677,19 @@
           "till": null,
           "text": "Möjliggöra bostadsändamål med inriktning mot grupp- och servicebostäder på Hertsön",
           "hash": "27cbc655de9f12b33911df9039ccb66990840d9d99fb030897aa303a33521798"
+        }
+      ]
+    },
+    "e8a2621203b323b67bc0": {
+      "namn": "Förslag till ny detaljplan för del av Centrum, Bocken 9",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2026-12-14-forslag-till-ny-detaljplan-for-del-av-centrum-bocken-9.html",
+      "versioner": [
+        {
+          "version": 1,
+          "fran": "2026-12-15",
+          "till": null,
+          "text": "Förtätning av bostäder",
+          "hash": "5ca9cd8e8f342fdf6775c97bf9f1ebcd1358f176c5092d879d1b6ad893b1ed51"
         }
       ]
     }

@@ -1,0 +1,32 @@
+{
+  "datum": "2026-12-15",
+  "forsta_matning": false,
+  "andringar": [
+    {
+      "typ": "andrad",
+      "namn": "Förslag till ny Detaljplan för del av Kronan, Logementet 1, Skidan 1 och del av Kronan 1:1",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2024-04-29-forslag-till-ny-detaljplan-for-del-av-kronan-logementet-1-skidan-1-och-del-av-kronan-11.html",
+      "andringar": {
+        "status": {
+          "tidigare": "På samråd",
+          "nu": "Under arbete"
+        }
+      }
+    },
+    {
+      "typ": "ny",
+      "namn": "Förslag till ny detaljplan för del av Centrum, Bocken 9",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2026-12-14-forslag-till-ny-detaljplan-for-del-av-centrum-bocken-9.html",
+      "nytt": {
+        "id": "e8a2621203b323b67bc0",
+        "arendenummer": "KLF2026/428",
+        "namn": "Förslag till ny detaljplan för del av Centrum, Bocken 9",
+        "omrade": "",
+        "status": "Under arbete",
+        "planprocess": "Förtätning av bostäder",
+        "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2026-12-14-forslag-till-ny-detaljplan-for-del-av-centrum-bocken-9.html",
+        "kalla": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html"
+      }
+    }
+  ]
+}
