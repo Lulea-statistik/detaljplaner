@@ -1,0 +1,28 @@
+{
+  "datum": "2026-12-21",
+  "forsta_matning": false,
+  "andringar": [
+    {
+      "typ": "andrad",
+      "namn": "Förslag till ny Detaljplan för del av Centrum, Fjärilen 3",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2023-11-03-forslag-till-ny-detaljplan-for-del-av-centrum-fjarilen-3.html",
+      "andringar": {
+        "planprocess": {
+          "tidigare": "Möjliggöra för bostäder, KLF2023/1699",
+          "nu": "ANTAGANDE: Möjliggöra för bostäder, KLF2023/1699"
+        }
+      }
+    },
+    {
+      "typ": "andrad",
+      "namn": "Förslag till ny Detaljplan för del av Stören 17 och Innerstaden 2:28",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2024-11-12-forslag-till-ny-detaljplan-for-del-av-storen-17-och-innerstaden-228.html",
+      "andringar": {
+        "status": {
+          "tidigare": "På granskning",
+          "nu": "Under arbete"
+        }
+      }
+    }
+  ]
+}

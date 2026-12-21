@@ -1,6 +1,6 @@
 {
   "startdatum": "2026-10-15",
-  "senast_observerad": "2026-12-15",
+  "senast_observerad": "2026-12-21",
   "planer": {
     "050b78742db49b3db2a7": {
       "namn": "Förslag till ny Detaljplan för Daggkåpan 2, Bergviken",
@@ -87,9 +87,16 @@
         {
           "version": 1,
           "fran": "2026-10-15",
-          "till": null,
+          "till": "2026-12-21",
           "text": "Möjliggöra för bostäder, KLF2023/1699",
           "hash": ""
+        },
+        {
+          "version": 2,
+          "fran": "2026-12-21",
+          "till": null,
+          "text": "ANTAGANDE: Möjliggöra för bostäder, KLF2023/1699",
+          "hash": "54f7f91f9ea99d51cce9c28a8336e5e86a96b0ae01255e56f52eb31f36ac16bc"
         }
       ]
     },

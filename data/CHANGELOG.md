@@ -1,10 +1,10 @@
-# Veckokontroll 2026-12-15
+# Veckokontroll 2026-12-21
 
 - Antal observerade planer: **48**
 - Förändringar: **2**
 - Ursprung: https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html
-- Tidpunkt (UTC): 2026-12-15T01:57:45+00:00
+- Tidpunkt (UTC): 2026-12-21T15:35:17+00:00
 
 ## Förändringar
-- andrad: [Förslag till ny Detaljplan för del av Kronan, Logementet 1, Skidan 1 och del av Kronan 1:1](https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2024-04-29-forslag-till-ny-detaljplan-for-del-av-kronan-logementet-1-skidan-1-och-del-av-kronan-11.html)
-- ny: [Förslag till ny detaljplan för del av Centrum, Bocken 9](https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2026-12-14-forslag-till-ny-detaljplan-for-del-av-centrum-bocken-9.html)
+- andrad: [Förslag till ny Detaljplan för del av Centrum, Fjärilen 3](https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2023-11-03-forslag-till-ny-detaljplan-for-del-av-centrum-fjarilen-3.html)
+- andrad: [Förslag till ny Detaljplan för del av Stören 17 och Innerstaden 2:28](https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2024-11-12-forslag-till-ny-detaljplan-for-del-av-storen-17-och-innerstaden-228.html)
