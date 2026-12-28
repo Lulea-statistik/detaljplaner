@@ -1,0 +1,32 @@
+{
+  "datum": "2026-12-28",
+  "forsta_matning": false,
+  "andringar": [
+    {
+      "typ": "andrad",
+      "namn": "Förslag till ny Detaljplan för Gammelstaden 6:166, Kyrkbyn",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2023-04-12-forslag-till-ny-detaljplan-for-gammelstaden-6166-kyrkbyn.html",
+      "andringar": {
+        "status": {
+          "tidigare": "På samråd",
+          "nu": "Under arbete"
+        }
+      }
+    },
+    {
+      "typ": "andrad",
+      "namn": "Förslag till ny Detaljplan för fastigheten Mjölkudden 3:11 och Skepparen 5",
+      "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2023-08-16-forslag-till-ny-detaljplan-for-fastigheten-mjolkudden-311-och-skepparen-5.html",
+      "andringar": {
+        "arendenummer": {
+          "tidigare": "KLF2023-1163",
+          "nu": "KLF2023/1163"
+        },
+        "planprocess": {
+          "tidigare": "Förändrad exploatering i Mjölkuddens centrum, KLF2023-1163",
+          "nu": "Förändrad exploatering i Mjölkuddens centrum, KLF2023/1163"
+        }
+      }
+    }
+  ]
+}

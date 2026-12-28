@@ -1,5 +1,5 @@
 {
-  "hamtad_utc": "2026-12-21T15:35:17+00:00",
+  "hamtad_utc": "2026-12-28T16:50:10+00:00",
   "kallista": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html",
   "antal": 48,
   "planer": [
@@ -28,7 +28,7 @@
       "arendenummer": "KLF2023/1745",
       "namn": "Förslag till ny Detaljplan för Gammelstaden 6:166, Kyrkbyn",
       "omrade": "",
-      "status": "På samråd",
+      "status": "Under arbete",
       "planprocess": "Möjliggöra för nytt bostadsområde, KLF 2023/1745",
       "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2023-04-12-forslag-till-ny-detaljplan-for-gammelstaden-6166-kyrkbyn.html",
       "kalla": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html"
@@ -265,11 +265,11 @@
     },
     {
       "id": "4b96398a3d28ada86a9f",
-      "arendenummer": "KLF2023-1163",
+      "arendenummer": "KLF2023/1163",
       "namn": "Förslag till ny Detaljplan för fastigheten Mjölkudden 3:11 och Skepparen 5",
       "omrade": "",
       "status": "Under arbete",
-      "planprocess": "Förändrad exploatering i Mjölkuddens centrum, KLF2023-1163",
+      "planprocess": "Förändrad exploatering i Mjölkuddens centrum, KLF2023/1163",
       "url": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2023-08-16-forslag-till-ny-detaljplan-for-fastigheten-mjolkudden-311-och-skepparen-5.html",
       "kalla": "https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html"
     },

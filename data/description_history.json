@@ -1,6 +1,6 @@
 {
   "startdatum": "2026-10-15",
-  "senast_observerad": "2026-12-21",
+  "senast_observerad": "2026-12-28",
   "planer": {
     "050b78742db49b3db2a7": {
       "namn": "Förslag till ny Detaljplan för Daggkåpan 2, Bergviken",
@@ -368,9 +368,16 @@
         {
           "version": 1,
           "fran": "2026-10-15",
-          "till": null,
+          "till": "2026-12-28",
           "text": "Förändrad exploatering i Mjölkuddens centrum, KLF2023-1163",
           "hash": ""
+        },
+        {
+          "version": 2,
+          "fran": "2026-12-28",
+          "till": null,
+          "text": "Förändrad exploatering i Mjölkuddens centrum, KLF2023/1163",
+          "hash": "fa4404032eed81b7041cabca6f66255c6e06ac0def9b1263d21d59c89b5e3661"
         }
       ]
     },

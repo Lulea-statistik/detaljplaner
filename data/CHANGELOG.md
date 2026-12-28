@@ -1,10 +1,10 @@
-# Veckokontroll 2026-12-21
+# Veckokontroll 2026-12-28
 
 - Antal observerade planer: **48**
 - Förändringar: **2**
 - Ursprung: https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner.html
-- Tidpunkt (UTC): 2026-12-21T15:35:17+00:00
+- Tidpunkt (UTC): 2026-12-28T16:50:10+00:00
 
 ## Förändringar
-- andrad: [Förslag till ny Detaljplan för del av Centrum, Fjärilen 3](https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2023-11-03-forslag-till-ny-detaljplan-for-del-av-centrum-fjarilen-3.html)
-- andrad: [Förslag till ny Detaljplan för del av Stören 17 och Innerstaden 2:28](https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2024-11-12-forslag-till-ny-detaljplan-for-del-av-storen-17-och-innerstaden-228.html)
+- andrad: [Förslag till ny Detaljplan för Gammelstaden 6:166, Kyrkbyn](https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2023-04-12-forslag-till-ny-detaljplan-for-gammelstaden-6166-kyrkbyn.html)
+- andrad: [Förslag till ny Detaljplan för fastigheten Mjölkudden 3:11 och Skepparen 5](https://www.lulea.se/samhalle--utveckling/samhallsplanering/detaljplaner/pagaende-detaljplaner/pagaende-planer/2023-08-16-forslag-till-ny-detaljplan-for-fastigheten-mjolkudden-311-och-skepparen-5.html)
